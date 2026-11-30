@@ -11,7 +11,7 @@ Target venue: *Computer Methods and Programs in Biomedicine* (Elsevier)
 
 All code, data, experiment logs, and figures backing the manuscript. Every number reported in the paper can be regenerated from a fresh clone.
 
-The manuscript itself is not distributed here: from release `v1.7` onward the archive carries no LaTeX source, no compiled paper and no supplementary PDF. Earlier tags and their Zenodo snapshots still contain them.
+The manuscript itself is not distributed in this archive: no LaTeX source, no compiled paper, no supplementary PDF.
 
 ## Quick start
 
