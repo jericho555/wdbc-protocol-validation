@@ -9,3 +9,7 @@ venv/
 *.pdf
 .vscode/
 .idea/
+
+# Paper text stays out of the public archive and its Zenodo snapshots.
+# Tracked through v1.6; untracked from v1.7. Files remain on the local disk.
+manuscript/

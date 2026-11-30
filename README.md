@@ -11,6 +11,8 @@ Target venue: *Computer Methods and Programs in Biomedicine* (Elsevier)
 
 All code, data, experiment logs, and figures backing the manuscript. Every number reported in the paper can be regenerated from a fresh clone.
 
+The manuscript itself is not distributed here: from release `v1.7` onward the archive carries no LaTeX source, no compiled paper and no supplementary PDF. Earlier tags and their Zenodo snapshots still contain them.
+
 ## Quick start
 
 ```bash
@@ -43,9 +45,8 @@ python scripts/visualize.py        # Regenerate all 15 figures
 │   ├── run_seeds.py             # Seed sensitivity
 │   ├── run_explain.py           # Explanation agreement metrics
 │   └── visualize.py             # Generates all 15 publication figures
-├── figures/                     # Pre-generated PNGs (300 dpi, used in manuscript)
+├── figures/                     # Pre-generated PNGs (300 dpi, used in the paper)
 ├── logs/                        # Raw stdout from each experiment run
-├── manuscript/                  # main.tex + references.bib (elsarticle class)
 └── requirements.txt             # Python dependencies
 ```
 
